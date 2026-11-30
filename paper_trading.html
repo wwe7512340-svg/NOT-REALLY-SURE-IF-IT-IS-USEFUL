@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paper Trading v8.5 — 2026-11-26</title>
+    <title>Paper Trading v8.5 — 2026-11-30</title>
     <meta name="description" content="TW Stocker v8.5 Paper Trading 實時績效追蹤">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
     <style>
@@ -92,7 +92,7 @@
     <h1>📈 Paper Trading v8.5</h1>
     <p class="subtitle">
         <span class="badge badge-live">● LIVE</span>
-        起始日 2026-11-26 | 更新 2026-11-26 | 初始資金 200,000 | 保留本金 10%，其餘投入
+        起始日 2026-11-30 | 更新 2026-11-30 | 初始資金 200,000 | 保留本金 10%，其餘投入
     </p>
 
     <div class="metrics">
@@ -149,32 +149,39 @@
             <tr><th>股票</th><th>參考收盤</th><th>停利</th><th>停損</th><th>執行日</th></tr>
             
         <tr>
+            <td><b>3661</b></td>
+            <td>3950.0</td>
+            <td>5273.0</td>
+            <td>2957.8</td>
+            <td>2026-12-01</td>
+        </tr>
+        <tr>
             <td><b>2618</b></td>
-            <td>45.7</td>
-            <td>52.6</td>
-            <td>42.0</td>
-            <td>2026-11-27</td>
+            <td>50.0</td>
+            <td>59.7</td>
+            <td>42.6</td>
+            <td>2026-12-01</td>
         </tr>
         <tr>
             <td><b>2412</b></td>
-            <td>163.5</td>
-            <td>188.0</td>
-            <td>150.4</td>
-            <td>2026-11-27</td>
+            <td>165.0</td>
+            <td>184.9</td>
+            <td>150.1</td>
+            <td>2026-12-01</td>
         </tr>
         <tr>
             <td><b>1216</b></td>
-            <td>78.7</td>
-            <td>90.5</td>
-            <td>72.4</td>
-            <td>2026-11-27</td>
+            <td>77.6</td>
+            <td>88.2</td>
+            <td>69.7</td>
+            <td>2026-12-01</td>
         </tr>
         <tr>
             <td><b>2603</b></td>
-            <td>252.5</td>
-            <td>290.4</td>
-            <td>232.3</td>
-            <td>2026-11-27</td>
+            <td>254.5</td>
+            <td>300.5</td>
+            <td>220.0</td>
+            <td>2026-12-01</td>
         </tr>
         </table>
     </div>
@@ -198,7 +205,7 @@ const ctx = document.getElementById('equityChart').getContext('2d');
 new Chart(ctx, {
     type: 'line',
     data: {
-        labels: ["2026-11-26"],
+        labels: ["2026-11-30"],
         datasets: [{
             label: 'Paper Trading 權益',
             data: [200000],
